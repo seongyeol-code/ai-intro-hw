@@ -12,6 +12,7 @@
 | [`week9_regression`](week9_regression) | 상관·회귀분석 | MATLAB | Auto MPG 데이터에서 마력 45 이하만 골라 단계적 선택(`stepwiselm`)으로 연비 회귀모델 만들기 |
 | [`week11_pca`](week11_pca) | 차원축소 (PCA) 기초 | Python | 평균을 뺀 데이터로 공분산 행렬 계산, `np.cov`로 검산 |
 | [`week12_perceptron`](week12_perceptron) | 퍼셉트론 | Python | 붓꽃 50개(setosa·versicolor)로 퍼셉트론을 직접 구현해 학습, 사용하는 특징 수에 따라 결과 비교 |
+| [`week13_chain_rule`](week13_chain_rule) | 체인룰과 역전파 | Python | 덧셈·곱셈 노드의 forward/backward로 계산 그래프를 만들어 연쇄법칙으로 기울기 계산, 수치 미분과 입력 변화량으로 검산 |
 
 각 폴더의 README에 파일별 설명과 실행 방법을 적어 두었습니다.
 
