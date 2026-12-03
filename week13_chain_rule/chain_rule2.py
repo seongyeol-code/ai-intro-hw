@@ -26,10 +26,10 @@ def run(w,x,b,verbose=True):
     dw,dx=mul.backward(dg)
 
     if verbose:
-        print("① Forward")
+        print("1 Forward")
         print(f"   g = w · x = {w} × {x} = {g}")
         print(f"   f = g + b = {g} + {b} = {f}\n")
-        print("② Backward")
+        print("2 Backward")
         print(f"   ∂f/∂f = {df}                        (씨앗)")
         print(f"   ∂f/∂g = {dg}   ∂f/∂b = {db}         (+ 노드: 그대로)")
         print(f"   ∂f/∂w = ∂f/∂g × x = {dg} × {x} = {dw}   (× 노드: 상대값 x)")
@@ -39,7 +39,7 @@ def run(w,x,b,verbose=True):
 
 def verify(w,x,b):
     base,grad=run(w,x,b,verbose=False)
-    print("③ 검산 - 입력을 1 올리면 f가 얼마나 움직이나")
+    print("3 검산 - 입력을 1 올리면 f가 얼마나 움직이나")
     print(f"   {'입력':<6}{'원래 f':>8}{'바꾼 뒤 f':>11}{'변화':>8}{'기울기':>9}")
     for name,new in (("w",(w+1,x,b)),
                      ("x",(w,x+1,b)),
@@ -52,7 +52,7 @@ if __name__=="__main__":
     run(W,X,B)
     verify(W,X,B)
 
-    print("\n④ f 를 x 의 함수로 보면  f = w·x + b = -2x + 3")
+    print("\n4 f 를 x 의 함수로 보면  f = w·x + b = -2x + 3")
     print(f"   {'x':>4}{'f':>8}")
     for xi in range(3,8):
         print(f"   {xi:>4}{W*xi+B:>8}")
